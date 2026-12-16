@@ -1,2 +1,1 @@
-print("whatup")
-print("gang")
+print("여기는 main 입니다.")
