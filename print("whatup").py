@@ -1,2 +1,0 @@
-print("whatup")
-print("gang")
